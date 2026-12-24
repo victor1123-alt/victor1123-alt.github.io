@@ -1,0 +1,12 @@
+{
+  "name": "victor-mks-log",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Victor Mk’s Log portfolio website",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

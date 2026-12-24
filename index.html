@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4f0">
+  <meta name="description" content="A portfolio of digital products, web experiences, and software projects.">
+  <title>Victor Mk’s Log</title>
+  <style>
+    :root{--paper:#f5f4f0;--ink:#17243a;--muted:#657184;--line:#d9dee5;--green:#c8a65a;--serif:Georgia,'Times New Roman',serif;--sans:Inter,'Segoe UI',Arial,sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-size:14px;font-weight:700;letter-spacing:-.03em}.brand span{color:#73776d}.navlinks{display:flex;gap:30px;align-items:center;font-size:12px;color:#5c5e58}.navlinks a:hover{color:#000}.nav-cta{background:#17243a;color:white;padding:12px 17px;border-radius:3px}.hero{padding:94px 0 82px;display:grid;grid-template-columns:1.5fr .7fr;gap:64px;align-items:end}.eyebrow{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#927234;font-weight:700}.hero h1{font-size:clamp(48px,7vw,84px);line-height:1.02;letter-spacing:-.065em;font-weight:600;margin:22px 0 24px;max-width:780px}.hero h1 i{font-family:var(--serif);font-weight:400;letter-spacing:-.06em;color:#927234}.hero-copy{font-size:16px;line-height:1.8;color:#4f5b6b;max-width:560px}.hero-aside{border-left:2px solid #c8a65a;padding-left:26px;padding-bottom:5px}.availability{font-size:11px;color:#4f5b6b;display:flex;align-items:center;gap:9px}.dot{height:7px;width:7px;background:#547e68;border-radius:100%}.aside-note{font-family:var(--sans);font-size:16px;font-weight:600;line-height:1.55;margin-top:24px;color:#17243a}.section{padding:30px 0 96px}.section-head{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--line);padding:0 0 16px;margin-bottom:28px}.section-head h2{font-weight:600;letter-spacing:-.035em;font-size:28px;margin:0}.count{color:var(--muted);font-size:11px}.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.project{min-height:360px;border:1px solid var(--line);padding:0 20px 20px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;background:#fff;transition:transform .2s,border-color .2s,box-shadow .2s;border-radius:5px}.project:nth-child(n){--accent:#38577d}.project:nth-child(3n+2){--accent:#907443}.project:nth-child(3n){--accent:#547e68}.project:hover{transform:translateY(-3px);border-color:#9aa9ba;box-shadow:0 10px 24px #17243a12}.preview{height:174px;margin:0 -20px 16px;position:relative;overflow:hidden;background:#e8edf2}.preview img{width:100%;height:100%;display:block;object-fit:cover;object-position:top center}.preview:after{content:"";position:absolute;inset:auto 0 0;height:28%;background:linear-gradient(transparent,#17243a20);pointer-events:none}.preview.art{background:radial-gradient(ellipse at 78% 18%,#eee1b9 0 8%,transparent 9%),radial-gradient(ellipse at 70% 72%,#7488a0 0 16%,transparent 17%),linear-gradient(135deg,#24364c,#536c84 55%,#c0b18b)}.preview.art:before{content:"MYZIK";position:absolute;left:23px;top:50px;color:#fff;font-size:42px;font-weight:700;letter-spacing:-.07em;text-shadow:2px 3px #17243a}.project-top{display:flex;justify-content:space-between;align-items:center}.tag{font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);border:1px solid #dce2e8;border-radius:2px;padding:7px 9px;background:#fff}.arrow{font-size:19px;color:var(--accent)}.project h3{font-size:25px;letter-spacing:-.045em;font-weight:600;margin:0 0 9px}.project p{font-size:13px;color:#5c6878;line-height:1.65;margin:0;max-width:390px}.project-foot{display:flex;justify-content:space-between;align-items:center;margin-top:22px;font-size:10px;color:#6b7684}.project-foot b{font-weight:600;color:var(--accent)}.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px;padding-top:8px}.about h2{font-size:38px;line-height:1.12;letter-spacing:-.055em;font-weight:600;margin:0}.about-copy{font-size:14px;line-height:1.85;color:#4f5b6b;max-width:590px}.about-copy p{margin:0 0 16px}.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}.fact{border-top:2px solid #c8a65a;padding-top:12px}.fact:nth-child(2){border-color:#38577d}.fact:nth-child(3){border-color:#547e68}.fact strong{display:block;font-size:11px;color:#17243a;font-weight:650;margin-bottom:6px}.fact span{font-size:10px;color:#657184}.contact{background:#17243a;color:#f7f7f4;padding:64px 0 30px;position:relative;overflow:hidden}.contact:before{content:"";position:absolute;width:330px;height:330px;border:1px solid #ffffff19;border-radius:50%;right:8%;top:-170px;box-shadow:0 0 0 32px #ffffff06,0 0 0 64px #ffffff04}.contact-inner{display:flex;justify-content:space-between;align-items:end;gap:30px;position:relative}.contact h2{font-size:clamp(38px,5.5vw,62px);letter-spacing:-.06em;font-weight:550;line-height:1.02;margin:16px 0 0}.contact h2 i{font-family:var(--serif);font-weight:400;color:#d9bd7c}.contact-link{border:1px solid #aeb8c5;padding:15px 20px;font-size:11px;white-space:nowrap;border-radius:3px}.contact-link:hover{background:#fff;color:var(--ink)}.footer{border-top:1px solid #ffffff2e;margin-top:52px;padding-top:18px;display:flex;justify-content:space-between;color:#c3cad3;font-size:10px;position:relative}.editable{outline:none}.editable:focus{box-shadow:0 2px var(--green)}@media(max-width:700px){.wrap{width:min(100% - 34px,540px)}.nav{height:65px}.navlinks{gap:14px;font-size:10px}.nav-cta{padding:10px}.hero{padding:66px 0 58px;display:block}.hero h1{font-size:clamp(45px,11vw,68px)}.hero-aside{margin-top:32px}.projects{grid-template-columns:1fr}.project{min-height:330px}.preview{height:170px}.section{padding-bottom:68px}.about{grid-template-columns:1fr;gap:24px}.about h2{font-size:34px}.facts{grid-template-columns:1fr 1fr}.contact-inner{align-items:start;flex-direction:column}.footer{margin-top:42px;gap:12px;flex-wrap:wrap}}
+  </style>
+  <style>
+    :root{--paper:#f7f8fa;--ink:#15253a;--muted:#526276;--line:#dce3eb;--green:#c8a65a}
+    .skip-link{position:absolute;left:16px;top:-60px;z-index:10;padding:12px 16px;background:#15253a;color:#fff;border-radius:3px}.skip-link:focus{top:12px}
+    .nav{height:76px;border-bottom-color:#d8e0e8}.brand{font-size:12px;letter-spacing:.09em}.brand span{color:#637187;font-weight:500}.navlinks{gap:28px;font-size:13px}.navlinks a{padding:10px 0}.navlinks a:focus-visible,.project:focus-visible,.contact-link:focus-visible,.filter:focus-visible{outline:3px solid #ad8741;outline-offset:4px}.nav-cta{padding:12px 17px!important;border-radius:3px;font-weight:600}
+    .hero{padding:88px 0 82px;grid-template-columns:minmax(0,1.45fr) minmax(230px,.55fr);gap:72px}.hero h1{font-size:clamp(48px,6.5vw,78px);letter-spacing:-.06em;line-height:1.06;margin:20px 0}.hero h1 i{font-style:normal}.hero-copy{font-size:16px;line-height:1.8;color:#4c5b6e}.hero-aside{padding:22px 16px 22px 24px;border-left:2px solid #ad8741;background:linear-gradient(90deg,#edf1f5 0,#edf1f500 100%)}.availability{text-transform:uppercase;letter-spacing:.09em;font-size:10px;font-weight:700}.aside-note{font-size:16px;line-height:1.6;margin-top:18px}
+    .section-head{margin-bottom:22px}.section-head h2{font-size:29px}.count{font-size:10px;letter-spacing:.1em;font-weight:650}.filterbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 24px}.filter-label{font-size:11px;color:#68778a;margin-right:5px}.filter{font:600 11px var(--sans);color:#42536a;background:#fff;border:1px solid #d8e0e8;padding:9px 13px;border-radius:3px;cursor:pointer}.filter:hover{border-color:#71849c}.filter[aria-pressed="true"]{background:#15253a;border-color:#15253a;color:#fff}.project[hidden]{display:none}.project{min-height:360px;border-color:#dce3eb;border-radius:4px;box-shadow:0 2px 8px #15253a08}.project:hover{transform:translateY(-2px);border-color:#adb9c8;box-shadow:0 10px 24px #15253a12}.preview{height:190px;background:#e7ecf2}.project-top{margin-bottom:16px}.tag{font-size:9px;font-weight:700;letter-spacing:.1em;color:#425878;border-color:#d9e0e8}.project h3{font-size:24px;line-height:1.2;letter-spacing:-.035em}.project p{font-size:13px;line-height:1.65;color:#526276}.project-foot{margin-top:20px;padding-top:13px;border-top:1px solid #edf0f3}.project-foot b{font-size:11px}.about{gap:70px}.about h2{font-size:36px;line-height:1.15}.about-copy{font-size:15px;line-height:1.8}.fact strong{font-size:12px}.fact span{font-size:11px;line-height:1.5}
+    .contact{background:#15253a;padding:58px 0 28px}.contact-link{background:#fff;color:#15253a;border:1px solid #fff;font-weight:650;padding:14px 18px}.contact-link:hover{background:#e7edf3;border-color:#e7edf3}.footer{font-size:11px}
+    @media(max-width:700px){.nav{height:auto;min-height:64px;padding:12px 0;gap:12px}.brand{font-size:10px}.navlinks{gap:10px;font-size:11px}.nav-cta{padding:10px 11px!important}.hero{padding:62px 0 52px;display:grid;grid-template-columns:1fr;gap:26px}.hero h1{font-size:clamp(43px,11vw,62px)}.hero-aside{margin:0;padding:17px 16px}.filterbar{gap:6px}.filter{padding:9px 11px}.project{min-height:330px}.preview{height:175px}.about{gap:24px}.contact-inner{gap:22px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+  <style>
+    /* Smart Bill palette: royal blue, black, white, and a pale blue wash. */
+    :root{--paper:#f5f8ff;--ink:#111827;--muted:#626b78;--line:#dce4f1;--green:#2468e8}
+    .eyebrow,.hero h1 i{color:#2468e8}
+    .hero-aside{border-color:#2468e8;background:linear-gradient(90deg,#edf4ff 0,#edf4ff00 100%)}
+    .dot{background:#2468e8}
+    .project:nth-child(n){--accent:#2468e8}
+    .project:nth-child(3n+2){--accent:#3478ec}
+    .project:nth-child(3n){--accent:#1954bd}
+    .project:hover{border-color:#9bb9ed;box-shadow:0 10px 24px #183a7214}
+    .preview.art{background:radial-gradient(ellipse at 78% 18%,#dce9ff 0 8%,transparent 9%),radial-gradient(ellipse at 70% 72%,#6896ed 0 16%,transparent 17%),linear-gradient(135deg,#142747,#2468e8 55%,#a8c5fa)}
+    .preview.art:before{text-shadow:2px 3px #17439a}
+    .fact{border-color:#2468e8}.fact:nth-child(2){border-color:#3478ec}.fact:nth-child(3){border-color:#1954bd}
+    .contact{background:#10213d}.contact h2 i{color:#9dbdff}
+    .contact-link:hover{background:#dce9ff;border-color:#dce9ff}
+    .skip-link:focus{background:#10213d}
+  </style>
+  <style>
+    .contact-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px;position:relative}
+    .contact-links a{display:inline-flex;align-items:center;gap:8px;padding:12px 15px;border:1px solid #ffffff45;border-radius:3px;color:#fff;font-size:12px;font-weight:600;transition:background .15s,border-color .15s}
+    .contact-links a:hover{background:#ffffff14;border-color:#9dbdff}
+    .contact-links .contact-primary{background:#2468e8;border-color:#2468e8}
+    .contact-links .contact-primary:hover{background:#3478ec;border-color:#3478ec}
+    @media(max-width:700px){.contact-links{gap:8px}.contact-links a{font-size:11px;padding:11px 12px}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="wrap nav">
+    <a class="brand" href="#top">VICTOR MK’S LOG</a>
+    <nav class="navlinks" aria-label="Main navigation"><a href="#work">Projects</a><a href="#about">Profile</a><a class="nav-cta" href="#contact">Contact</a></nav>
+  </header>
+  <main id="main">
+    <div id="top"></div>
+    <section class="wrap hero">
+      <div><div class="eyebrow">Software development · Digital products</div><h1>Building useful<br><i>digital experiences.</i></h1><p class="hero-copy">A selection of web and software projects across education, communication, commerce, and productivity. Each project is designed to make a practical task easier to access and use.</p></div>
+      <aside class="hero-aside"><div class="availability"><span class="dot"></span> Selected work</div><div class="aside-note">Thoughtful design.<br>Practical technology.</div></aside>
+    </section>
+    <section class="wrap section" id="work">
+      <div class="section-head"><h2>Featured projects</h2><span class="count" id="project-count" aria-live="polite">06 PROJECTS</span></div>
+      <div class="filterbar" role="group" aria-label="Filter projects by category"><span class="filter-label">Show:</span><button class="filter" type="button" data-filter="all" aria-pressed="true">All work</button><button class="filter" type="button" data-filter="education" aria-pressed="false">Education</button><button class="filter" type="button" data-filter="commerce" aria-pressed="false">Commerce</button><button class="filter" type="button" data-filter="community" aria-pressed="false">Community</button><button class="filter" type="button" data-filter="product" aria-pressed="false">Products</button></div>
+      <div class="projects">
+        <a class="project" href="https://chitchatunknown.up.railway.app" target="_blank" rel="noreferrer"><div class="preview"><img src="https://image.thum.io/get/width/1200/crop/700/https://chitchatunknown.up.railway.app" alt="ChitChatUnknown website preview" loading="lazy"></div><div class="project-top"><span class="tag">Web app</span><span class="arrow">↗</span></div><div><h3>ChitChatUnknown</h3><p>A social chat experience made for meeting people and starting conversations.</p><div class="project-foot"><b>Visit project</b><span>Live on Railway</span></div></div></a>
+        <a class="project" href="https://smart-bill-jagl-staging.b12sites.com" target="_blank" rel="noreferrer"><div class="preview"><img src="https://image.thum.io/get/width/1200/crop/700/https://smart-bill-jagl-staging.b12sites.com" alt="Smart Bill website preview" loading="lazy"></div><div class="project-top"><span class="tag">Product · Staging</span><span class="arrow">↗</span></div><div><h3>Smart Bill</h3><p>A smarter billing project focused on making everyday money workflows easier to manage.</p><div class="project-foot"><b>Visit staging project</b><span>Live preview</span></div></div></a>
+        <article class="project"><div class="preview art" role="img" aria-label="Colorful Myzik music project artwork"></div><div class="project-top"><span class="tag">Digital product</span><span class="arrow">✳</span></div><div><h3>Myzik</h3><p>A music project exploring a more personal way to discover and enjoy sound.</p><div class="project-foot"><b>Product concept</b><span>In the collection</span></div></div></article>
+        <a class="project" href="https://ictslides-production.up.railway.app" target="_blank" rel="noreferrer"><div class="preview"><img src="https://image.thum.io/get/width/1200/crop/700/https://ictslides-production.up.railway.app" alt="ICT Slides website preview" loading="lazy"></div><div class="project-top"><span class="tag">Education</span><span class="arrow">↗</span></div><div><h3>ICT Slides</h3><p>A learning resource for making information and communication technology easier to explore.</p><div class="project-foot"><b>Visit project</b><span>Live on Railway</span></div></div></a>
+        <a class="project" href="https://vanta-luxe.vercel.app" target="_blank" rel="noreferrer"><div class="preview"><img src="https://image.thum.io/get/width/1200/crop/700/https://vanta-luxe.vercel.app" alt="Vanta Luxe website preview" loading="lazy"></div><div class="project-top"><span class="tag">E-commerce</span><span class="arrow">↗</span></div><div><h3>Vanta Luxe</h3><p>A polished luxury storefront with a refined visual identity and focused shopping experience.</p><div class="project-foot"><b>Visit project</b><span>Live on Vercel</span></div></div></a>
+        <a class="project" href="https://divine-destiny-school-exam-portal.b12sites.com/" target="_blank" rel="noreferrer"><div class="preview"><img src="https://image.thum.io/get/width/1200/crop/700/https://divine-destiny-school-exam-portal.b12sites.com/" alt="Divine Destiny School Exam Portal preview" loading="lazy"></div><div class="project-top"><span class="tag">Education</span><span class="arrow">↗</span></div><div><h3>Divine Destiny Exam Portal</h3><p>A school exam portal supporting a clearer digital experience for students and educators.</p><div class="project-foot"><b>Visit project</b><span>Live preview</span></div></div></a>
+      </div>
+    </section>
+    <section class="wrap section" id="about">
+      <div class="about"><div><div class="eyebrow">Profile</div><h2>Technology with a<br>practical purpose.</h2></div><div class="about-copy"><p>This portfolio brings together work in software development and digital product creation. The projects span several areas, from learning resources and school services to online communication and commerce.</p><p>The focus across this work is straightforward: make digital services clear to understand, easy to navigate, and useful to the people they serve.</p><div class="facts"><div class="fact"><strong>Focus</strong><span>Web & software projects</span></div><div class="fact"><strong>Areas</strong><span>Education · commerce · community</span></div><div class="fact"><strong>Approach</strong><span>Clear, accessible, useful</span></div></div></div></div>
+    </section>
+  </main>
+  <footer class="contact" id="contact"><div class="wrap"><div class="contact-inner"><div><div class="eyebrow" style="color:#9dbdff">Contact</div><h2>Get in touch<br><i>or explore the work.</i></h2></div><a class="contact-link" href="#work">View projects ↑</a></div><div class="contact-links" aria-label="Contact and social links"><a class="contact-primary" href="mailto:mkvictor579@gmail.com">Email Victor ↗</a><a href="tel:07072074319">Call 07072074319 ↗</a><a href="https://github.com/victor1123-alt" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://x.com/victormk01" target="_blank" rel="noopener noreferrer">X ↗</a></div><div class="footer"><span>Victor Mk’s Log</span><span>Education · communication · commerce</span><a href="#top">Back to top ↑</a></div></div></footer>
+  <script>
+    const filterButtons = [...document.querySelectorAll('.filter')];
+    const projectCards = [...document.querySelectorAll('.project')];
+    const projectCount = document.getElementById('project-count');
+    const categories = ['community', 'product', 'product', 'education', 'commerce', 'education'];
+    projectCards.forEach((card, index) => { card.dataset.category = categories[index]; });
+    filterButtons.forEach(button => button.addEventListener('click', () => {
+      const category = button.dataset.filter;
+      let visible = 0;
+      filterButtons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+      projectCards.forEach(card => {
+        const show = category === 'all' || card.dataset.category === category;
+        card.hidden = !show;
+        if (show) visible++;
+      });
+      projectCount.textContent = `${String(visible).padStart(2, '0')} PROJECT${visible === 1 ? '' : 'S'}`;
+    }));
+  </script>
+</body>
+</html>
