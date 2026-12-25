@@ -35,6 +35,16 @@
     .contact{background:#10213d}.contact h2 i{color:#9dbdff}
     .contact-link:hover{background:#dce9ff;border-color:#dce9ff}
     .skip-link:focus{background:#10213d}
+    .certificate{padding-top:12px}
+    .certificate-card{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(240px,.7fr);gap:32px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:5px;padding:24px}
+    .certificate-image{display:block;width:100%;height:auto;border:1px solid #e0e4e9;border-radius:4px;background:#fff}
+    .certificate-details h3{font-size:23px;line-height:1.25;letter-spacing:-.035em;margin:12px 0 10px}
+    .certificate-details p{font-size:14px;line-height:1.7;color:#526276;margin:0 0 18px}
+    .certificate-issuer{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#2468e8}
+    .certificate-course{font-size:12px;color:#68778a}
+    .certificate-details a{display:inline-block;padding:11px 14px;border-radius:3px;background:#2468e8;color:#fff;font-size:11px;font-weight:650}
+    .certificate-details a:hover{background:#1954bd}
+    @media(max-width:700px){.certificate-card{grid-template-columns:1fr;gap:20px;padding:16px}.certificate-details h3{font-size:21px}}
   </style>
   <style>
     .contact-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px;position:relative}
@@ -49,7 +59,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="wrap nav">
     <a class="brand" href="#top">VICTOR MK’S LOG</a>
-    <nav class="navlinks" aria-label="Main navigation"><a href="#work">Projects</a><a href="#about">Profile</a><a class="nav-cta" href="#contact">Contact</a></nav>
+    <nav class="navlinks" aria-label="Main navigation"><a href="#work">Projects</a><a href="#certification">Certificate</a><a href="#about">Profile</a><a class="nav-cta" href="#contact">Contact</a></nav>
   </header>
   <main id="main">
     <div id="top"></div>
@@ -67,6 +77,18 @@
         <a class="project" href="https://ictslides-production.up.railway.app" target="_blank" rel="noreferrer"><div class="preview"><img src="https://image.thum.io/get/width/1200/crop/700/https://ictslides-production.up.railway.app" alt="ICT Slides website preview" loading="lazy"></div><div class="project-top"><span class="tag">Education</span><span class="arrow">↗</span></div><div><h3>ICT Slides</h3><p>A learning resource for making information and communication technology easier to explore.</p><div class="project-foot"><b>Visit project</b><span>Live on Railway</span></div></div></a>
         <a class="project" href="https://vanta-luxe.vercel.app" target="_blank" rel="noreferrer"><div class="preview"><img src="https://image.thum.io/get/width/1200/crop/700/https://vanta-luxe.vercel.app" alt="Vanta Luxe website preview" loading="lazy"></div><div class="project-top"><span class="tag">E-commerce</span><span class="arrow">↗</span></div><div><h3>Vanta Luxe</h3><p>A polished luxury storefront with a refined visual identity and focused shopping experience.</p><div class="project-foot"><b>Visit project</b><span>Live on Vercel</span></div></div></a>
         <a class="project" href="https://divine-destiny-school-exam-portal.b12sites.com/" target="_blank" rel="noreferrer"><div class="preview"><img src="https://image.thum.io/get/width/1200/crop/700/https://divine-destiny-school-exam-portal.b12sites.com/" alt="Divine Destiny School Exam Portal preview" loading="lazy"></div><div class="project-top"><span class="tag">Education</span><span class="arrow">↗</span></div><div><h3>Divine Destiny Exam Portal</h3><p>A school exam portal supporting a clearer digital experience for students and educators.</p><div class="project-foot"><b>Visit project</b><span>Live preview</span></div></div></a>
+      </div>
+    </section>
+    <section class="wrap section certificate" id="certification" aria-labelledby="certification-heading">
+      <div class="section-head"><h2 id="certification-heading">Certification</h2><span class="count">HARVARDX · CS50X</span></div>
+      <div class="certificate-card">
+        <img class="certificate-image" src="assets/harvardx-cs50x-certificate-enhanced.png" alt="Enhanced, enlarged preview of the HarvardX certificate for Victor Agbai, CS50x: Introduction to Computer Science" loading="lazy">
+        <div class="certificate-details">
+          <div class="certificate-issuer">HarvardX · edX</div>
+          <h3>CS50x: Introduction to Computer Science</h3>
+          <p>Successfully completed the course and received a passing grade. Harvard University’s introduction to computer science covers foundational concepts in computing and programming.</p>
+          <span class="certificate-course">Certificate image provided for portfolio display</span>
+        </div>
       </div>
     </section>
     <section class="wrap section" id="about">
